@@ -665,11 +665,11 @@
     const toolsData = [
       { name: "Adobe Premiere Pro", cat: "editing", icon: "img/premiere.svg", fit: "tile", role: { en: "Primary Video Editing", ar: "المونتاج الرئيسي" }, badge: { en: "Editing & Motion", ar: "مونتاج وموشن" } },
       { name: "Adobe After Effects", cat: "editing", icon: "img/aftereffects.svg", fit: "tile", role: { en: "Motion Graphics & Videograph", ar: "موشن جرافيك وفيديوجراف" }, badge: { en: "Editing & Motion", ar: "مونتاج وموشن" } },
-      { name: "CapCut", cat: "editing", icon: "img/capcut.svg", fit: "tile", role: { en: "Fast Social & Reels Cuts", ar: "مونتاج سريع للريلز والسوشيال" }, badge: { en: "Editing & Motion", ar: "مونتاج وموشن" } },
+      { name: "CapCut", cat: "editing", icon: "img/capcut.svg", fit: "glyph", role: { en: "Fast Social & Reels Cuts", ar: "مونتاج سريع للريلز والسوشيال" }, badge: { en: "Editing & Motion", ar: "مونتاج وموشن" } },
       { name: "Adobe Photoshop", cat: "design", icon: "img/photoshop.svg", fit: "tile", role: { en: "Thumbnails, Graphics & Assets", ar: "تصميم الصور المصغرة والجرافيك" }, badge: { en: "Design & Visuals", ar: "تصميم وجرافيك" } },
       { name: "Flow", cat: "ai-video", icon: "img/flow.png", fit: "tile", role: { en: "AI Video Generation & Direction", ar: "توليد وإخراج مشاهد الفيديو بالـ AI" }, badge: { en: "AI Video & Image", ar: "فيديو وصور AI" } },
       { name: "Higgsfield", cat: "ai-video", icon: "img/higgsfield.png", fit: "tile", role: { en: "AI Cinematic Motion & Shots", ar: "لقطات سينمائية بالذكاء الاصطناعي" }, badge: { en: "AI Video & Image", ar: "فيديو وصور AI" } },
-      { name: "ElevenLabs", cat: "ai-voice", icon: "img/elevenlabs.svg", fit: "tile", role: { en: "AI Voice Synthesis & Dubbing", ar: "توليد ودبلجة الأصوات بالـ AI" }, badge: { en: "AI Writing & Voice", ar: "كتابة وصوت AI" } },
+      { name: "ElevenLabs", cat: "ai-voice", icon: "img/elevenlabs.svg", fit: "glyph", role: { en: "AI Voice Synthesis & Dubbing", ar: "توليد ودبلجة الأصوات بالـ AI" }, badge: { en: "AI Writing & Voice", ar: "كتابة وصوت AI" } },
       { name: "ChatGPT", cat: "ai-voice", icon: "img/chatgpt.svg", fit: "glyph", role: { en: "Scriptwriting & Prompting", ar: "كتابة السكربتات والأفكار" }, badge: { en: "AI Writing & Voice", ar: "كتابة وصوت AI" } },
       { name: "Google Gemini", cat: "ai-voice", icon: "img/gemini.png", fit: "glyph", role: { en: "Research, Packaging & Workflow", ar: "البحث وتطوير المحتوى" }, badge: { en: "AI Writing & Voice", ar: "كتابة وصوت AI" } }
     ];
@@ -843,7 +843,7 @@
         card.className = "p-4 rounded-2xl bg-white border border-slate-200 hover:border-blue-300 shadow-sm transition-all flex items-start gap-3.5";
         card.innerHTML = `
           <div class="w-10 h-10 rounded-xl bg-blue-50 flex items-center justify-center shrink-0 overflow-hidden">
-            <img src="${tool.icon}" alt="${tool.name} icon" class="${tool.fit === "tile" ? "w-10 h-10 rounded-xl object-contain" : "w-8 h-8 object-contain"}" width="40" height="40" loading="lazy" />
+            <img src="${tool.icon}" alt="${tool.name} icon" class="${tool.fit === "tile" ? "w-10 h-10 rounded-xl object-cover" : "w-8 h-8 object-contain"}" width="40" height="40" loading="lazy" />
           </div>
           <div class="min-w-0">
             <div class="text-sm font-bold text-slate-900">${tool.name}</div>
